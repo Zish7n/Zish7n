@@ -1,58 +1,75 @@
-# Hi, I'm Zeeshan 👋
+<h1 align="center">Hi 👋, I'm Muhammed</h1>
+<h3 align="center">Aspiring Design Verification Engineer · VLSI · Embedded Systems</h3>
 
-### Electronics & Communication Engineering Graduate | ASIC Design & Verification
+<p align="center">
+ECE graduate track (LBS College of Engineering, Kasaragod, 2022–2026), training in Advanced VLSI Design and Verification at Maven Silicon, Bangalore.
+</p>
 
-I'm an ECE graduate passionate about **VLSI, RTL Design, and Functional Verification**. Currently pursuing Advanced VLSI Design and Verification training at **Maven Silicon**, developing practical skills in digital design, verification methodologies, and ASIC design flows.
-
-I enjoy working on digital systems, developing RTL modules, building testbenches, and exploring hardware design and verification concepts.
-
----
-
-### 🛠️ Technical Skills
-
-- **HDL:** Verilog, SystemVerilog
-- **Programming:** C, Python
-- **Design & Verification:** RTL Design, Functional Verification, Testbench Development, FSM Design, Digital Logic
-- **EDA Tools:** ModelSim (QuestaSim), Synopsys Design Compiler, VC SpyGlass
-- **Protocols:** APB, SPI
-- **Currently Learning:** UVM, Advanced SystemVerilog
+- 🔭 Working on **APB-to-SPI bridge** design and verification
+- 🌱 Learning **SystemVerilog** and **UVM**
+- 📫 Reach me at **YOUR_EMAIL**
 
 ---
 
-### 🚀 Featured Projects
+## ⚡ What I Do
 
-**1. APB-to-SPI Protocol Bridge**
-- Designed a synthesizable APB-to-SPI bridge using Verilog.
-- Developed modular RTL blocks and testbenches.
-- Verified SPI data transfers across multiple SPI modes.
-- Performed synthesis using Synopsys Design Compiler and lint checking using VC SpyGlass.
-
-**2. Smart RF Anomaly Detector**
-- Developed a Python-based RF jamming detection pipeline.
-- Applied antenna-array simulation and 2D-DFT features.
-- Built a Streamlit dashboard for detection and direction-of-arrival estimation.
-
-**3. Smart Greenhouse Automation System**
-- Developed an ESP8266-based automated greenhouse system.
-- Integrated multiple sensors using MQTT.
-- Implemented real-time monitoring and control using Adafruit IO.
+- 🧩 RTL design and FSM design in Verilog
+- 🧪 Testbench development and functional verification
+- 🔍 Lint checking and synthesis
+- 🤖 Embedded and IoT projects
 
 ---
 
-### 📚 Currently Learning
-- SystemVerilog
-- Universal Verification Methodology (UVM)
-- ASIC Design and Verification Flows
-- RTL Design and Verification
+## 🛠️ Tech Stack
+
+### Languages
+
+![Verilog](https://img.shields.io/badge/Verilog-1F6FEB?style=for-the-badge&logo=v&logoColor=white)
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-6E40C9?style=for-the-badge&logo=v&logoColor=white)
+![UVM](https://img.shields.io/badge/UVM-D29922?style=for-the-badge)
+
+<img src="https://skillicons.dev/icons?i=c,python" alt="C, Python" />
+
+### Hardware & Tools
+
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,git,github,latex" alt="Arduino, Raspberry Pi, Git, GitHub, LaTeX" />
+
+`ModelSim / QuestaSim` · `Quartus Prime` · `Synopsys Design Compiler` · `VC SpyGlass` · `ESP32`
+
+### Protocols
+
+`APB` · `SPI`
 
 ---
 
-### 🤝 Connect With Me
+## 🚀 Projects
 
-- **LinkedIn:** [Zeeshan Hussain C](https://www.linkedin.com/in/zeeshan-hussain-c/)
-- **GitHub:** [@Zish7n](https://github.com/Zish7n)
-- **Email:** zeeshanhussain8129@gmail.com
+| Project | What it does | Tech |
+|---|---|---|
+| **APB-to-SPI Bridge** | APB interface, baud generator, shift register, slave select | Verilog |
+| **AI Fire Detection** | Detects fire and sends GSM alerts | Raspberry Pi, YOLOv11, Python |
+| **Elderly Fall Detection** | IoT fall alerts | ESP32, MPU6050, Blynk, C |
+| **Smart Greenhouse** | Sensor automation with web dashboard | ESP8266, MQTT, Adafruit IO |
 
 ---
 
-*Always learning, building, and exploring the world of semiconductor design.*
+## 🌱 Currently Exploring
+
+- ✅ Constrained-random verification
+- 📊 Functional coverage
+- 📐 Assertions (SVA)
+
+---
+
+## 📊 GitHub
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" alt="Top languages" />
+</p>
+
+## 🔗 Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
+
+<p align="center"><i>Design it. Break it. Verify it.</i></p>
