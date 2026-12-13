@@ -5,7 +5,6 @@
 ECE graduate (LBS College of Engineering, Kasaragod, 2022–2026), training in Advanced VLSI Design and Verification at Maven Silicon, Bangalore.
 </p>
 
-- 🔭 Working on **APB-to-SPI bridge** design and verification
 - 🌱 Learning **SystemVerilog** and **UVM**
 - 📫 Reach me at [zeeshanhussain8129@gmail.com](mailto:zeeshanhussain8129@gmail.com)
 
@@ -33,7 +32,7 @@ ECE graduate (LBS College of Engineering, Kasaragod, 2022–2026), training in A
 
 ### Hardware & Tools
 
-<img src="https://skillicons.dev/icons?i=arduino,git,github" alt="Arduino, Git, GitHub" />
+<img src="https://skillicons.dev/icons?i=arduino" alt="Arduino" />
 
 `ModelSim / QuestaSim` · `Synopsys Design Compiler` · `VC SpyGlass` · `ESP8266` · `ESP32` · `scikit-learn` · `Streamlit`
 
@@ -68,12 +67,6 @@ ECE graduate (LBS College of Engineering, Kasaragod, 2022–2026), training in A
 
 ---
 
-## 📊 GitHub
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Zish7n&show_icons=true&theme=tokyonight" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zish7n&layout=compact&theme=tokyonight" alt="Top languages" />
-</p>
 
 ## 🔗 Connect
 
