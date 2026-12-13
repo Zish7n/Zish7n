@@ -1,13 +1,13 @@
-<h1 align="center">Hi 👋, I'm Muhammed</h1>
+<h1 align="center">Hi 👋, I'm Zeeshan </h1>
 <h3 align="center">Aspiring Design Verification Engineer · VLSI · Embedded Systems</h3>
 
 <p align="center">
-ECE graduate track (LBS College of Engineering, Kasaragod, 2022–2026), training in Advanced VLSI Design and Verification at Maven Silicon, Bangalore.
+ECE graduate (LBS College of Engineering, Kasaragod, 2022–2026), training in Advanced VLSI Design and Verification at Maven Silicon, Bangalore.
 </p>
 
 - 🔭 Working on **APB-to-SPI bridge** design and verification
 - 🌱 Learning **SystemVerilog** and **UVM**
-- 📫 Reach me at **YOUR_EMAIL**
+- 📫 Reach me at [zeeshanhussain8129@gmail.com](mailto:zeeshanhussain8129@gmail.com)
 
 ---
 
@@ -16,7 +16,8 @@ ECE graduate track (LBS College of Engineering, Kasaragod, 2022–2026), trainin
 - 🧩 RTL design and FSM design in Verilog
 - 🧪 Testbench development and functional verification
 - 🔍 Lint checking and synthesis
-- 🤖 Embedded and IoT projects
+- 🤖 Embedded and IoT systems
+- 📡 Python-based signal processing and ML
 
 ---
 
@@ -32,13 +33,13 @@ ECE graduate track (LBS College of Engineering, Kasaragod, 2022–2026), trainin
 
 ### Hardware & Tools
 
-<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,git,github,latex" alt="Arduino, Raspberry Pi, Git, GitHub, LaTeX" />
+<img src="https://skillicons.dev/icons?i=arduino,git,github" alt="Arduino, Git, GitHub" />
 
-`ModelSim / QuestaSim` · `Quartus Prime` · `Synopsys Design Compiler` · `VC SpyGlass` · `ESP32`
+`ModelSim / QuestaSim` · `Synopsys Design Compiler` · `VC SpyGlass` · `ESP8266` · `ESP32` · `scikit-learn` · `Streamlit`
 
 ### Protocols
 
-`APB` · `SPI`
+`APB` · `SPI` · `MQTT`
 
 ---
 
@@ -46,10 +47,16 @@ ECE graduate track (LBS College of Engineering, Kasaragod, 2022–2026), trainin
 
 | Project | What it does | Tech |
 |---|---|---|
-| **APB-to-SPI Bridge** | APB interface, baud generator, shift register, slave select | Verilog |
-| **AI Fire Detection** | Detects fire and sends GSM alerts | Raspberry Pi, YOLOv11, Python |
-| **Elderly Fall Detection** | IoT fall alerts | ESP32, MPU6050, Blynk, C |
-| **Smart Greenhouse** | Sensor automation with web dashboard | ESP8266, MQTT, Adafruit IO |
+| **APB-to-SPI Bridge** | Synthesizable bridge, verified across multiple SPI modes | Verilog, ModelSim, Design Compiler, SpyGlass |
+| **Smart RF Anomaly Detector** | Jamming detection and direction-of-arrival dashboard | Python, scikit-learn, Streamlit |
+| **Smart Greenhouse** | Automated fan, pump and lights with web dashboard | ESP8266, Adafruit IO, MQTT |
+
+---
+
+## 💼 Experience & Certification
+
+- **Embedded System Intern**, SinroRobotics Pvt Ltd (June 2025)
+- **Embedded System Design with ARM**, NPTEL (IIT Kharagpur)
 
 ---
 
@@ -64,12 +71,12 @@ ECE graduate track (LBS College of Engineering, Kasaragod, 2022–2026), trainin
 ## 📊 GitHub
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" alt="Top languages" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Zish7n&show_icons=true&theme=tokyonight" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zish7n&layout=compact&theme=tokyonight" alt="Top languages" />
 </p>
 
 ## 🔗 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/zeeshan-hussain-c-b9848a361)
 
 <p align="center"><i>Design it. Break it. Verify it.</i></p>
